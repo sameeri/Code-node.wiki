@@ -30,6 +30,9 @@ Saibaba Vinayakaya Namaha! Saraswati Devi
 * https://docs.npmjs.com/getting-started/using-a-package.json
 * https://docs.npmjs.com/files/package.json
 
+#### npm package vs module
+* https://docs.npmjs.com/how-npm-works/packages
+
 #### Configuring npm
 * https://docs.npmjs.com/misc/config
 
