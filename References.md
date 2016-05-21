@@ -38,3 +38,6 @@ Saibaba Vinayakaya Namaha! Saraswati Devi
 
 #### Semantic Versioning
 * http://semver.org/
+
+#### Symbolic Links
+* https://en.wikipedia.org/wiki/Symbolic_link
