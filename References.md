@@ -41,3 +41,6 @@ Saibaba Vinayakaya Namaha! Saraswati Devi
 
 #### Symbolic Links
 * https://en.wikipedia.org/wiki/Symbolic_link
+
+#### libuv
+http://nikhilm.github.io/uvbook/?utm_source=nodeweekly&utm_medium=email
