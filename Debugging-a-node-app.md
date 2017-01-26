@@ -23,7 +23,7 @@ This URL can be just copied and pasted in a chrome instance.
 
 And voila we should have the developer tools, access to all the source files and the common debug environment. (That is, if you do know how to debug in the chrome dev. tools)
 
-
+This is possible with the [Chrome debugger protocol](https://developer.chrome.com/devtools/docs/debugger-protocol)
 
 
 
