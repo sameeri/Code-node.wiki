@@ -9,7 +9,7 @@ The gist is:
 
 > How? Have node > 6 and start your app with the --inspect switch
 
-To debug your node app, start the app with a `--inspect`` switch.
+To debug your node app, start the app with a `--inspect` switch.
 
 ```sh
 > node app.js --inspect
