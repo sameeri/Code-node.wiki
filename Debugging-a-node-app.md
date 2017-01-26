@@ -15,13 +15,15 @@ To debug your node app, start the app with a `--inspect`` switch.
 > node app.js --inspect
 ```
 
-The app should start running but we should also see a url which reads
+The app should start running but we should also see a URL which begins with
 
-> 
+> chrome-devtools://..
 
-This can be just copied and pasted in a chrome instance
+This URL can be just copied and pasted in a chrome instance.
 
-and voila we should have the developer tools, access to all the source files and the common debug environment. (That is, if you do know how to debug in the chrome dev. tools)
+And voila we should have the developer tools, access to all the source files and the common debug environment. (That is, if you do know how to debug in the chrome dev. tools)
+
+
 
 
 
