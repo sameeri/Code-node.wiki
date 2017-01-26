@@ -1,7 +1,7 @@
 Saibaba Vinayakaya Namaha! Saraswati devi
 ------- ------------------ --------------
 
-On June 24, 2016, Paul Irish published a medium post https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27#.ult7rej91
+On June 24, 2016, [Paul Irish](https://github.com/sameeri/People/blob/master/Paul%20Irish.md) published a medium post https://medium.com/@paul_irish/debugging-node-js-nightlies-with-chrome-devtools-7c4a1b95ae27#.ult7rej91
 
 The gist is: 
 
